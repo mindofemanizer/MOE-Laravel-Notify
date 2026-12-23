@@ -1,6 +1,6 @@
-﻿# MOE Laravel Notify
+# MOE Laravel Notify
 
-Package notifikasi multichannel untuk Laravel â€” email, SMS, WhatsApp, in-app, dan push.
+Package notifikasi multichannel untuk Laravel — email, SMS, WhatsApp, in-app, dan push.
 
 ## Persyaratan
 
@@ -134,4 +134,4 @@ composer test
 
 ## Lisensi
 
-MIT Â© MOE (MindOfEmanizer)
+MIT © MOE (MindOfEmanizer)

@@ -4,13 +4,13 @@ Package notifikasi multichannel untuk Laravel — email, SMS, WhatsApp, in-app, 
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-notify:dev-main
+composer require moe/laravel-notify:^1.0
 php artisan vendor:publish --provider="Moe\\Notify\\NotifyServiceProvider" --tag="moe-notify-config"
 php artisan migrate
 ```
